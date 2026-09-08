@@ -52,8 +52,8 @@ export const faqs = [
 ];
 
 export const socialLinks = {
-    telegramChannel: "https://t.me/goalgenie",
-    whatsappChannel: "https://whatsapp.com/channel/0029VbAphTJ72WU14j751Y3G",
+    telegramChannel: "https://t.me/gurutipsvip",
+    whatsappChannel: "https://whatsapp.com/channel/0029Vb8yi9LEFeXcQgPWRT08",
     facebookPage: "https://www.facebook.com/profile.php?id=61577808615330&mibextid=ZbWKwL",
     xPage: "https://www.x.com/@goalgeniee",
     instagramPage: "https://www.instagram.com/goalgeniee",

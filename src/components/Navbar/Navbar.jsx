@@ -29,8 +29,8 @@ const Navbar1 = () => {
     return (
         <header className={menuOpen ? "menu-open" : ""}>
             <NavLink to="/" className='logo' onClick={closeMenu}>
-                <img src={Logo} alt='goalgenie_logo' />
-                <span className="brand">Goal Genie</span>
+                <img src={Logo} alt='gurutips_logo' />
+                <span className="brand">Guru Tips</span>
             </NavLink>
             <nav className={menuOpen ? "open" : ""}>
                 <NavLink to="/" title='predictions' onClick={closeMenu} end>Home</NavLink>

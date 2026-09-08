@@ -165,7 +165,7 @@ export default function Tips({ userData }) {
 
   return (
     <div className="tips">
-      <AppHelmet title={"Goal Genie"} location={'/'} />
+      <AppHelmet title={"Guru Tips"} location={'/'} />
       <div className='container'>
         <div className="filter-wrapper">
           <p>{formattedDate}</p>
