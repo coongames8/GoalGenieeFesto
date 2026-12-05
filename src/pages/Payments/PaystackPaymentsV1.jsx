@@ -16,6 +16,7 @@ import "./Payments.scss";
 
 // API Configuration
 const API_BASE_URL = import.meta.env.VITE_PAYSTACK_API_BASE_URL;
+const appId = import.meta.env.VITE_APP_ID
 
 export default function PaystackPaymentsV1({ setUserData }) {
   const { price, setPrice } = useContext(PriceContext);
@@ -106,7 +107,7 @@ export default function PaystackPaymentsV1({ setUserData }) {
       attempts++;
 
       try {
-        const response = await fetch(`${API_BASE_URL}/api/status/${reference}`);
+        const response = await fetch(`${API_BASE_URL}/api/status/${reference}?appId=${appId}`);
         const data = await response.json();
 
         if (data.success) {
@@ -169,6 +170,7 @@ export default function PaystackPaymentsV1({ setUserData }) {
   const submitOTP = async (reference, otp) => {
     try {
       const response = await fetch(`${API_BASE_URL}/api/submit-otp`, {
+        appId,
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ otp: otp.trim(), reference: reference }),
@@ -215,6 +217,7 @@ export default function PaystackPaymentsV1({ setUserData }) {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
+          appId,
           email: email,
           amount: amountToPay,
           phone: formattedPhone,
