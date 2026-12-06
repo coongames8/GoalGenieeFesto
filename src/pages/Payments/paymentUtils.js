@@ -28,9 +28,9 @@ export const SUBSCRIPTION_PLANS = {
     },
     {
       id: "yearly",
-      value: 8500,
+      value: 8000,
       label: "1 Year VIP",
-      price: "KSH 8500",
+      price: "KSH 8000",
       period: "Yearly",
     },
   ],
@@ -53,7 +53,7 @@ export const getSubscriptionPeriod = (price) => {
   if (price === 250 || price === 2) return "Daily";
   if (price === 850 || price === 7) return "Weekly";
   if (price === 3000 || price === 23) return "Monthly";
-  if (price === 8500 || price === 65) return "Yearly";
+  if (price === 8000 || price === 65) return "Yearly";
   return "Weekly";
 };
 
@@ -62,7 +62,7 @@ export const getPlanName = (price) => {
   if (price === 250 || price === 2) return "Daily";
   if (price === 850 || price === 7) return "Weekly";
   if (price === 3000 || price === 23) return "Monthly";
-  if (price === 8500 || price === 65) return "Yearly";
+  if (price === 8000 || price === 65) return "Yearly";
   return "Weekly";
 };
 

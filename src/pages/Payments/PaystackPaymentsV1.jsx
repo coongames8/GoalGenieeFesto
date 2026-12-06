@@ -36,7 +36,7 @@ export default function PaystackPaymentsV1({ setUserData }) {
   const [processing, setProcessing] = useState(false);
   const [convertedPrices, setConvertedPrices] = useState({
     daily: 250,
-    weekly: 800,
+    weekly: 850,
     monthly: 2500,
     yearly: 8000,
   });
@@ -45,7 +45,7 @@ export default function PaystackPaymentsV1({ setUserData }) {
   // Price options in KES (base currency)
   const priceOptions = {
     Daily: 250,
-    Weekly: 800,
+    Weekly: 850,
     Monthly: 2500,
     Yearly: 8000,
   };
@@ -53,7 +53,7 @@ export default function PaystackPaymentsV1({ setUserData }) {
   // Subscription plans
   const subscriptionPlans = [
     { id: "daily", value: 250, label: "Daily VIP", period: "Daily" },
-    { id: "weekly", value: 800, label: "7 Days VIP", period: "Weekly" },
+    { id: "weekly", value: 850, label: "7 Days VIP", period: "Weekly" },
     { id: "monthly", value: 2500, label: "30 Days VIP", period: "Monthly" },
     { id: "yearly", value: 8000, label: "1 Year VIP", period: "Yearly" },
   ];

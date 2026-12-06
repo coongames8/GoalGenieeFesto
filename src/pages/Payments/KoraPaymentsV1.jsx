@@ -19,7 +19,7 @@ export default function KoraPaymentsV1({ setUserData }) {
     daily: 250,
     weekly: 850,
     monthly: 3000,
-    yearly: 8500,
+    yearly: 8000,
   });
   const [isLoadingRate, setIsLoadingRate] = useState(false);
   const [showCountrySelector, setShowCountrySelector] = useState(false);
@@ -33,7 +33,7 @@ export default function KoraPaymentsV1({ setUserData }) {
     Daily: 250,
     Weekly: 850,
     Monthly: 3000,
-    Yearly: 8500,
+    Yearly: 8000,
   };
 
   // Subscription plans
@@ -41,7 +41,7 @@ export default function KoraPaymentsV1({ setUserData }) {
     { id: "daily", value: 250, label: "Daily VIP", period: "Daily" },
     { id: "weekly", value: 850, label: "7 Days VIP", period: "Weekly" },
     { id: "monthly", value: 3000, label: "30 Days VIP", period: "Monthly" },
-    { id: "yearly", value: 8500, label: "1 Year VIP", period: "Yearly" },
+    { id: "yearly", value: 8000, label: "1 Year VIP", period: "Yearly" },
   ];
 
   // Convert prices for Nigeria only
