@@ -26,9 +26,9 @@ export default function Payments({ setUserData }) {
       case "crypto":
         return <CryptoPayments key={key} setUserData={setUserData} />;
       case "mpesa":
-        return getCurrencyCode() === "KES" ? <PaystackPaymentsV1 setUserData={setUserData} /> : <KoraPaymentsV1 setUserData={setUserData} />;
+        return <KoraPaymentsV1 setUserData={setUserData} />;//getCurrencyCode() === "KES" ? <PaystackPaymentsV1 setUserData={setUserData} /> : <KoraPaymentsV1 setUserData={setUserData} />;
       default:
-        return getCurrencyCode() === "KES" ? <PaystackPaymentsV1 setUserData={setUserData} /> : <KoraPaymentsV1 setUserData={setUserData} />;
+        return <KoraPaymentsV1 setUserData={setUserData} />;//getCurrencyCode() === "KES" ? <PaystackPaymentsV1 setUserData={setUserData} /> : <KoraPaymentsV1 setUserData={setUserData} />;
     }
   }, [paymentType, setUserData]);
 
